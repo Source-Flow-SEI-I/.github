@@ -1,6 +1,6 @@
 # 鉛尘詩织
 > [!NOTE]
-> [English](https://github.com/Source-Flow-SEI-I/.github/docs/me/en.md)|[日本語](https://github.com/Source-Flow-SEI-I/.github/docs/me/jp.md)
+> [English](https://github.com/Source-Flow-SEI-I/.github/blob/main/docs/me/en.md)|[日本語](https://github.com/Source-Flow-SEI-I/.github/blob/main/docs/me/jp.md)
 
 你好，我叫**鉛尘詩织**，一名正在读高中的个人开发者，也是一名**独立游戏制作人**
 > [!TIP]

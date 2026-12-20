@@ -1,6 +1,6 @@
 # 鉛尘詩织（Namari Hokori Shiori）
 > [!NOTE]
-> [中文](https://github.com/Source-Flow-SEI-I/.github/profile/README.md)|[English](https://github.com/Source-Flow-SEI-I/.github/docs/me/en.md)
+> [中文](https://github.com/Source-Flow-SEI-I/.github/blob/main/profile/README.md)|[English](https://github.com/Source-Flow-SEI-I/.github/blob/main/docs/me/en.md)
 
 こんにちは、**鉛尘詩织**（Namari Hokori Shiori）です。高校に通いながら個人開発もやっている、**インディーゲーム開発者**です。
 > [!TIP]
