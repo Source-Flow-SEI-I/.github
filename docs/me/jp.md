@@ -1,8 +1,8 @@
-# 鉛尘詩织（NamariHokoriShi Ori）
+# 鉛尘詩•织（NamariHokoriShi Ori）
 > [!NOTE]
 > [中文](https://github.com/Source-Flow-SEI-I/.github/blob/main/profile/README.md)|[English](https://github.com/Source-Flow-SEI-I/.github/blob/main/docs/me/en.md)
 
-こんにちは、**鉛尘詩织**（NamariHokoriShi Ori）です。高校に通いながら個人開発もやっている、**インディーゲーム開発者**です。
+こんにちは、**鉛尘詩•织**（NamariHokoriShi Ori）です。高校に通いながら個人開発もやっている、**インディーゲーム開発者**です。
 > [!TIP]
 > 名前について
 
@@ -14,7 +14,7 @@
 
 **织** 創作の「過程」を表し、身を賭して作品を紡いでいきます。
 
-- 鉛尘詩织 / 鉛尘詩 織、「鉛尘詩」は創作の結果と表現を表し、「织」は開発・創作の過程そのものです。
+- 鉛尘詩•织 / 鉛尘詩 • 織、「鉛尘詩」は創作の結果と表現を表し、「织」は開発・創作の過程そのものです。
 
 ------
 
