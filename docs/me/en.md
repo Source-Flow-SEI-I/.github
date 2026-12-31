@@ -12,9 +12,11 @@ Hi, I'm **鉛尘詩•织**（NamariHokoriShi Ori）, an individual developer cu
 
 **詩 (Poetry)** Represents the "work" of creation, expressed outwardly — a symbol of my desire to express.
 
+**Charon** Pluto's largest moon
+
 **织 (Weave)** Represents the "process" of creation, weaving my work with everything I have.
 
-- 鉛尘詩•织 / 鉛尘詩 • 织 — "鉛尘詩" stands for the result and expression of creation, while "织" is the process of developing and creating.
+- 鉛尘詩•织 — "鉛尘詩" stands for the result and expression of creation, while "织" is the process of developing and creating.
 
 ------
 
@@ -31,7 +33,7 @@ As for AI, I think it's a great tool, but one shouldn't rely on it too heavily �
 > [!NOTE]
 > About me
 
-- As an indie game developer, I'm currently using my spare time to develop a fairly large-scale game, and I'm preparing to found my personal game studio "**HUB LAB**" (Hub Laboratory).
+- As an indie game developer, I'm currently using my spare time to develop a fairly large-scale game, and I'm preparing to found my personal game studio "**HUB Studio**".
 - I really love the music of **KAMITSUBAKI STUDIO** (神椿スタジオ), and since I enjoy Japanese songs, I'm also **learning Japanese**. Oh, and I'm also an observer of the "ヰ" group (ヰ組).
 - My favorite games are "Minecraft" and "Survivalcraft"; "Blue Archive" is a close second.
 ![Image](https://raw.githubusercontent.com/Source-Flow-SEI-I/.github/main/app_icon.png "ヰ世界情緒")
